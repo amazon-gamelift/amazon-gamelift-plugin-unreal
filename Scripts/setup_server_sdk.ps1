@@ -1,7 +1,7 @@
 # Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
 # SPDX-License-Identifier: Apache-2.0
 
-$sdkUrl = "https://github.com/amazon-gamelift/amazon-gamelift-servers-cpp-server-sdk/releases/download/v5.6.1/GameLift-Cpp-ServerSDK-5.6.1.zip"
+$sdkUrl = "https://github.com/amazon-gamelift/amazon-gamelift-servers-cpp-server-sdk/releases/download/v5.6.2/GameLift-Cpp-ServerSDK-5.6.2.zip"
 $rootDir = Resolve-Path "$PSScriptRoot\.."
 $tempFolder = Join-Path $rootDir "Temp"
 $downloadFolder = Join-Path $tempFolder "downloads"

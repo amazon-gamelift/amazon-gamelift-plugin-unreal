@@ -1,0 +1,2 @@
+- Includes security improvements to the Dockerfile for the OpenTelemetry collector container used to publish telemetry metrics.
+- Updates the CloudWatch Logs permissions in the OpenTelemetry collector CloudFormation template to include log group ARNs.
