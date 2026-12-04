@@ -1,5 +1,10 @@
 CHANGELOG
 
+# 3.4.2 (12/04/2026)
+- Includes security improvements to the Dockerfile for the OpenTelemetry collector container used to publish telemetry metrics.
+- Updates the CloudWatch Logs permissions in the OpenTelemetry collector CloudFormation template to include log group ARNs.
+- Updates the server SDK to version 5.6.2.
+
 # 3.4.1 (10/22/2026)
 - Updates the server SDK to version 5.6.1, which includes security improvements to the WebSocket connection to Amazon GameLift Servers.
 

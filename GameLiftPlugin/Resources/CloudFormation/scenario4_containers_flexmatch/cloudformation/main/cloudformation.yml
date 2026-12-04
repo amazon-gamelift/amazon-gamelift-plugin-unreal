@@ -594,7 +594,9 @@ Resources:
                     - logs:CreateLogStream
                     - logs:CreateLogGroup
                     - logs:PutRetentionPolicy
-                  Resource: !Sub 'arn:aws:logs:*:${AWS::AccountId}:log-group:*:log-stream:*'
+                  Resource:
+                    - !Sub 'arn:aws:logs:*:${AWS::AccountId}:log-group:*:log-stream:*'
+                    - !Sub 'arn:aws:logs:*:${AWS::AccountId}:log-group:*'
         - []
 
   ContainerGroupResource:
@@ -603,7 +605,7 @@ Resources:
       GameServerContainerDefinition: 
         ContainerName: !Ref ContainerImageNameParameter
         ImageUri: !Ref ContainerImageUriParameter
-        ServerSdkVersion: "5.6.1"
+        ServerSdkVersion: "5.6.2"
         PortConfiguration:
           ContainerPortRanges:
             - FromPort: !Ref FleetUdpFromPortParameter
