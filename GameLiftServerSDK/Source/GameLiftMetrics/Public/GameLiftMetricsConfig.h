@@ -73,7 +73,7 @@ public:
      * Typical MTU for Internet packets is 1500 bytes.
      * We set the default to 1472, leaving room for headers.
      *
-     * For use with collector on same machine or with AWS jumbo packets this value can be bumped up past 1500 bytes.
+     * For use with collector on same machine or with Amazon Web Services jumbo packets this value can be bumped up past 1500 bytes.
      */
     UPROPERTY(Config, EditAnywhere, BlueprintReadOnly, Category="GameLift Metrics")
     int32 MaxPacketSize = 1472;

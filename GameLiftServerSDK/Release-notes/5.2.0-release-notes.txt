@@ -1,2 +1,2 @@
 - Added support for GameLift container fleets.
-- Added the option to initialize the SDK using AWS Region and AWS Credentials, providing an alternative to AuthToken based authentication.
+- Added the option to initialize the SDK using Amazon Web Services Region and Amazon Web Services Credentials, providing an alternative to AuthToken based authentication.
