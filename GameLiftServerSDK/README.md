@@ -11,8 +11,8 @@ Follow these steps to set up the SDK for Unreal Engine and add it to your Unreal
 
 You’ll need the following tools to install and run the plugin with your Unreal projects.
 
-* An AWS account to use with Amazon GameLift Servers. To use the plugin guided workflows, you need a user profile with your AWS account and access credentials. See [Set up an AWS account](https://docs.aws.amazon.com/gamelift/latest/developerguide/setting-up-aws-login.html) for help with these steps:
-    * Sign up for an AWS account.
+* An Amazon Web Services account to use with Amazon GameLift Servers. To use the plugin guided workflows, you need a user profile with your Amazon Web Services account and access credentials. See [Set up an Amazon Web Services account](https://docs.aws.amazon.com/gamelift/latest/developerguide/setting-up-aws-login.html) for help with these steps:
+    * Sign up for an Amazon Web Services account.
     * Create a user with permissions to use Amazon GameLift Servers.
     * Set up programmatic access with long-term IAM credentials.
 * A source-built version of the Unreal Engine editor. You need a source-built editor to package a multiplayer game server build. See these Unreal Engine documentation topics:
@@ -30,6 +30,7 @@ If you're starting a new Unreal project, create a game using the Third Person te
 ### Step 2: Get the plugin
 
 1. Download the plugin `GameLift-Cpp-ServerSDK-UnrealPlugin-<version>.zip` from the repository’s [**Releases**](https://github.com/amazon-gamelift/amazon-gamelift-plugin-unreal/releases) page or clone the repository if you plan to customize it.
+   * In the China Regions, download `GameLift-Cpp-ServerSDK-UnrealPlugin-<version>.zip` from Amazon S3 at `https://gamelift-server-sdk-release.s3.cn-north-1.amazonaws.com.cn/unreal/GameLift-Cpp-ServerSDK-UnrealPlugin-<version>.zip` instead, and then unzip the downloaded file.
 2. If you downloaded the plugin from the [**Releases**](https://github.com/amazon-gamelift/amazon-gamelift-plugin-unreal/releases) page, unzip the downloaded file `GameLift-Cpp-ServerSDK-UnrealPlugin-<version>.zip`. 
 3. If you cloned the repository, run the following command in the root directory of the repository:
    
@@ -80,7 +81,7 @@ After you add the server SDK to your game project, see these Amazon GameLift Ser
 
 ## Metrics
 
-This telemetry metrics solution enables the feature to collect and ship telemetry metrics from your game servers hosted on Amazon GameLift Servers to AWS services for monitoring and observability. For detailed setup and usage instructions, see [METRICS.md](../TelemetryMetrics/METRICS.md).
+This telemetry metrics solution enables the feature to collect and ship telemetry metrics from your game servers hosted on Amazon GameLift Servers to Amazon Web Services services for monitoring and observability. For detailed setup and usage instructions, see [METRICS.md](../TelemetryMetrics/METRICS.md).
 
 ![Telemetry Metrics on Amazon Grafana Dashboard](../TelemetryMetrics/telemetry_metrics.png)
 
