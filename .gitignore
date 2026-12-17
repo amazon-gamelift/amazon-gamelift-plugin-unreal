@@ -13,3 +13,4 @@ GameLiftServerSDK/Source/GameLiftServerSDK/Private/aws/*
 GameLiftServerSDK/Source/GameLiftServerSDK/Public/aws/*
 GameLiftServerSDK/ThirdParty/*
 GameLiftPlugin/Source/GameLiftServer/*
+build/

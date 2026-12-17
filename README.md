@@ -32,8 +32,8 @@ Amazon Managed Grafana dashboards to monitor game server performance. For setup 
 * [About Amazon GameLift Servers](http://aws.amazon.com/gamelift/servers)
 * [Amazon GameLift Servers plugin guide](https://docs.aws.amazon.com/gamelift/latest/developerguide/unreal-plugin.html)
 * [Telemetry Metrics Setup Guide](./TelemetryMetrics/METRICS.md)
-* [AWS Game Tech forum](https://repost.aws/topics/TAo6ggvxz6QQizjo9YIMD35A/game-tech/c/amazon-gamelift)
-* [AWS for Games blog](https://aws.amazon.com/blogs/gametech/)
+* [Amazon Web Services Game Tech forum](https://repost.aws/topics/TAo6ggvxz6QQizjo9YIMD35A/game-tech/c/amazon-gamelift)
+* [Amazon Web Services for Games blog](https://aws.amazon.com/blogs/gametech/)
 * [Amazon GameLift Servers toolkit](https://github.com/amazon-gamelift/amazon-gamelift-toolkit)
 * [Contributing guidelines](https://github.com/amazon-gamelift/amazon-gamelift-plugin-unreal/blob/main/CONTRIBUTING.md)
 

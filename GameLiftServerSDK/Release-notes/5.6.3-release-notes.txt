@@ -1,0 +1,1 @@
+- Adds support for the Amazon Web Services China Regions to the OpenTelemetry collector CloudFormation template and dashboards used to publish telemetry metrics.
